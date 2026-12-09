@@ -9,6 +9,14 @@
 #include <atomic>
 #include <string>
 
+/**
+ * @brief Select generator-level events using a rule defined in Gaudi steering.
+ *
+ * The rule is compiled during initialization and evaluated once per event
+ * on the input MCParticle collection.
+ *
+ * @author Pantelis Kontaxakis
+ */
 class FCCTruthEventFilter final
     : public k4FWCore::FilterPredicate<bool(const edm4hep::MCParticleCollection&)> {
   using Base = k4FWCore::FilterPredicate<bool(const edm4hep::MCParticleCollection&)>;
